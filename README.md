@@ -1,7 +1,7 @@
 # Trabajo Final de MyS - CESE 
 ## Controlador PWM Personalizado (IP Core AXI4-Lite) sobre Xilinx Zynq-7010
 
-Desarrollo de un sistema embebido heterogéneo Hardware/Software (**PS + PL**) implementado sobre la plataforma **Digilent Arty Z7-10** (`xc7z010clg400-1`). El diseño encapsula un generador de Modulación por Ancho de Pulso (PWM) determinista en VHDL dentro de un periférico personalizado **AXI4-Lite**, controlado dinámicamente en tiempo real desde una aplicación *bare-metal* en lenguaje C ejecutada en el procesador **ARM Cortex-A9** mediante consola **CoreSight DCC** sobre JTAG.
+Desarrollo de un sistema embebido heterogéneo Hardware/Software (**PS + PL**) implementado sobre la plataforma **Digilent Arty Z7-10** . El diseño encapsula un generador de Modulación por Ancho de Pulso (PWM) determinista en VHDL dentro de un periférico personalizado **AXI4-Lite**, controlado dinámicamente en tiempo real desde una aplicación *bare-metal* en lenguaje C ejecutada en el procesador **ARM Cortex-A9** mediante consola **CoreSight DCC** sobre JTAG.
 
 > **Contexto Académico:** Trabajo Práctico Final de la asignatura *Microarquitecturas y Softcores* — Maestría en Inteligencia Artificial Embebida (MIAE - FIUBA). Forma parte de la capa de excitación física del Equipo de Prueba Automatizado (EPA) del proyecto *"Diagnóstico para sistemas electrónicos con telemetría de degradación"*.
 
