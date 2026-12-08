@@ -1,7 +1,7 @@
 # compile vhdl design source files
 vhdl xil_defaultlib  \
-"C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator.vhd" \
-"C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd" \
+"../../../../TPF_Micro_PWM.srcs/sim_1/imports/TPF/pwm_generator.vhd" \
+"../../../../TPF_Micro_PWM.srcs/sim_1/imports/TPF/pwm_generator_tb.vhd" \
 
 # Do not sort compile order
 nosort

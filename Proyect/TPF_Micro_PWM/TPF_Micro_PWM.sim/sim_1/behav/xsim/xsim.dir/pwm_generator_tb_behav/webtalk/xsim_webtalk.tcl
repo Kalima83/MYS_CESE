@@ -1,6 +1,6 @@
-webtalk_init -webtalk_dir D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/
+webtalk_init -webtalk_dir D:/TPF_Micro/MYS_CESE/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/
 webtalk_register_client -client project
-webtalk_add_data -client project -key date_generated -value "Tue Dec  8 18:00:23 2026" -context "software_version_and_target_device"
+webtalk_add_data -client project -key date_generated -value "Tue Dec  8 19:23:12 2026" -context "software_version_and_target_device"
 webtalk_add_data -client project -key product_version -value "XSIM v2018.1 (64-bit)" -context "software_version_and_target_device"
 webtalk_add_data -client project -key build_version -value "2188600" -context "software_version_and_target_device"
 webtalk_add_data -client project -key os_platform -value "WIN64" -context "software_version_and_target_device"
@@ -14,7 +14,7 @@ webtalk_add_data -client project -key target_package -value "not_applicable" -co
 webtalk_add_data -client project -key target_speed -value "not_applicable" -context "software_version_and_target_device"
 webtalk_add_data -client project -key random_id -value "5849e99b-0d67-448e-916f-30fcaecf9338" -context "software_version_and_target_device"
 webtalk_add_data -client project -key project_id -value "46abd93c179b44dfac068de860a16b66" -context "software_version_and_target_device"
-webtalk_add_data -client project -key project_iteration -value "6" -context "software_version_and_target_device"
+webtalk_add_data -client project -key project_iteration -value "8" -context "software_version_and_target_device"
 webtalk_add_data -client project -key os_name -value "Microsoft Windows 8 or later , 64-bit" -context "user_environment"
 webtalk_add_data -client project -key os_release -value "major release  (build 9200)" -context "user_environment"
 webtalk_add_data -client project -key cpu_name -value "Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz" -context "user_environment"
@@ -23,10 +23,9 @@ webtalk_add_data -client project -key total_processors -value "1" -context "user
 webtalk_add_data -client project -key system_ram -value "17.000 GB" -context "user_environment"
 webtalk_register_client -client xsim
 webtalk_add_data -client xsim -key Command -value "xsim" -context "xsim\\command_line_options"
-webtalk_add_data -client xsim -key trace_waveform -value "true" -context "xsim\\usage"
 webtalk_add_data -client xsim -key runtime -value "4 ms" -context "xsim\\usage"
 webtalk_add_data -client xsim -key iteration -value "2" -context "xsim\\usage"
-webtalk_add_data -client xsim -key Simulation_Time -value "0.66_sec" -context "xsim\\usage"
-webtalk_add_data -client xsim -key Simulation_Memory -value "16692_KB" -context "xsim\\usage"
-webtalk_transmit -clientid 3015909420 -regid "" -xml D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/usage_statistics_ext_xsim.xml -html D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/usage_statistics_ext_xsim.html -wdm D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/usage_statistics_ext_xsim.wdm -intro "<H3>XSIM Usage Report</H3><BR>"
+webtalk_add_data -client xsim -key Simulation_Time -value "0.62_sec" -context "xsim\\usage"
+webtalk_add_data -client xsim -key Simulation_Memory -value "9360_KB" -context "xsim\\usage"
+webtalk_transmit -clientid 3061822937 -regid "" -xml D:/TPF_Micro/MYS_CESE/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/usage_statistics_ext_xsim.xml -html D:/TPF_Micro/MYS_CESE/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/usage_statistics_ext_xsim.html -wdm D:/TPF_Micro/MYS_CESE/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/xsim.dir/pwm_generator_tb_behav/webtalk/usage_statistics_ext_xsim.wdm -intro "<H3>XSIM Usage Report</H3><BR>"
 webtalk_terminate

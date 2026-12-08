@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.runs/synth_1'
+HD_PWD='D:/TPF_Micro/MYS_CESE/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
