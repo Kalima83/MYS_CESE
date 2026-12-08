@@ -1,0 +1,17 @@
+0.6
+2018.1
+Apr  4 2018
+19:30:32
+C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator.vhd,1791922986,vhdl,C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd,,,pwm_generator,,,,,,,,
+C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd,1796753646,vhdl,,,,pwm_generator_tb,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ip/design_1_auto_pc_0/sim/design_1_auto_pc_0.v,1796435394,verilog,,,,design_1_auto_pc_0,,axi_protocol_checker_v2_0_2;axi_vip_v1_1_2;processing_system7_vip_v1_0_4;smartconnect_v1_0;xilinx_vip,../../../../TPF_Micro_PWM.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog;../../../../TPF_Micro_PWM.srcs/sources_1/bd/design_1/ipshared/b193/hdl;../../../../TPF_Micro_PWM.srcs/sources_1/bd/design_1/ipshared/ec67/hdl;D:/Xilinx/Vivado/2018.1/data/xilinx_vip/include,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ip/design_1_processing_system7_0_0/sim/design_1_processing_system7_0_0.v,1796435389,verilog,,D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ip/design_1_auto_pc_0/sim/design_1_auto_pc_0.v,,design_1_processing_system7_0_0,,axi_protocol_checker_v2_0_2;axi_vip_v1_1_2;processing_system7_vip_v1_0_4;smartconnect_v1_0;xilinx_vip,../../../../TPF_Micro_PWM.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog;../../../../TPF_Micro_PWM.srcs/sources_1/bd/design_1/ipshared/b193/hdl;../../../../TPF_Micro_PWM.srcs/sources_1/bd/design_1/ipshared/ec67/hdl;D:/Xilinx/Vivado/2018.1/data/xilinx_vip/include,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ip/design_1_pwm_axi_ip_0_0/sim/design_1_pwm_axi_ip_0_0.vhd,1796435393,vhdl,,,,design_1_pwm_axi_ip_0_0,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ip/design_1_rst_ps7_0_100M_0/sim/design_1_rst_ps7_0_100M_0.vhd,1796435393,vhdl,,,,design_1_rst_ps7_0_100m_0,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ipshared/5dd2/hdl/pwm_axi_ip_v1_0.vhd,1796435393,vhdl,,,,pwm_axi_ip_v1_0,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ipshared/5dd2/hdl/pwm_axi_ip_v1_0_S00_AXI.vhd,1796435393,vhdl,,,,pwm_axi_ip_v1_0_s00_axi,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/ipshared/5dd2/src/pwm_generator.vhd,1796435393,vhdl,,,,,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.ip_user_files/bd/design_1/sim/design_1.vhd,1796435368,vhdl,,,,design_1;design_1_ps7_0_axi_periph_0;s00_couplers_imp_uyskka,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sim/sim_1/behav/xsim/glbl.v,1522801934,verilog,,,,glbl,,axi_protocol_checker_v2_0_2;axi_vip_v1_1_2;processing_system7_vip_v1_0_4;smartconnect_v1_0;xilinx_vip,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.srcs/sim_1/new/pwm_axi_ip_tb.vhd,1796687907,vhdl,,,,pwm_axi_ip_tb,,,,,,,,
+D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.vhd,1796435368,vhdl,,,,design_1_wrapper,,,,,,,,

@@ -1,0 +1,64 @@
+#include <stdio.h>
+#include "xil_io.h"
+#include "xparameters.h"
+
+#define PWM_BASE_ADDR   XPAR_PWM_AXI_IP_0_S00_AXI_BASEADDR
+#define REG_SEL_FREQ    0x00  // slv_reg0(1 downto 0)
+#define REG_DUTY_CYCLE  0x04  // slv_reg1(7 downto 0)
+
+int main(void) {
+    int op = 0, val = 0;
+    u32 sel_freq = 0, duty = 128;
+
+    // Desactivar buffering para que printf salga de inmediato por JTAG
+    setvbuf(stdin, NULL, _IONBF, 0);
+    setvbuf(stdout, NULL, _IONBF, 0);
+
+    Xil_Out32(PWM_BASE_ADDR + REG_SEL_FREQ, sel_freq);
+    Xil_Out32(PWM_BASE_ADDR + REG_DUTY_CYCLE, duty);
+
+    printf("\r\n==========================================\r\n");
+    printf("  Controlador PWM por AXI4-Lite (JTAG)    \r\n");
+    printf("  Base Addr: 0x%08X                     \r\n", PWM_BASE_ADDR);
+    printf("==========================================\r\n");
+
+    while (1) {
+        printf("\r\n[1] Selector frecuencia (0-3)\r\n");
+        printf("[2] Duty Cycle (0-255)\r\n");
+        printf("[3] Leer registros actuales\r\n");
+        printf("Opcion > ");
+
+        if (scanf("%d", &op) != 1) {
+            while (getchar() != '\n');
+            continue;
+        }
+
+        if (op == 1) {
+            printf("Ingrese sel_freq (0 - 3): ");
+            if (scanf("%d", &val) == 1 && val >= 0 && val <= 3) {
+                sel_freq = (u32)val;
+                Xil_Out32(PWM_BASE_ADDR + REG_SEL_FREQ, sel_freq);
+                printf("OK -> sel_freq = %u\r\n", (unsigned int)sel_freq);
+            } else {
+                printf("Fuera de rango.\r\n");
+            }
+        }
+        else if (op == 2) {
+            printf("Ingrese duty_cycle (0 - 255): ");
+            if (scanf("%d", &val) == 1 && val >= 0 && val <= 255) {
+                duty = (u32)val;
+                Xil_Out32(PWM_BASE_ADDR + REG_DUTY_CYCLE, duty);
+                printf("OK -> duty_cycle = %u\r\n", (unsigned int)duty);
+            } else {
+                printf("Fuera de rango.\r\n");
+            }
+        }
+        else if (op == 3) {
+            u32 r0 = Xil_In32(PWM_BASE_ADDR + REG_SEL_FREQ);
+            u32 r1 = Xil_In32(PWM_BASE_ADDR + REG_DUTY_CYCLE);
+            printf("slv_reg0 (sel_freq)   = %u\r\n", (unsigned int)(r0 & 0x3));
+            printf("slv_reg1 (duty_cycle) = %u\r\n", (unsigned int)(r1 & 0xFF));
+        }
+    }
+    return 0;
+}

@@ -1,0 +1,90 @@
+/*
+ * main.c
+ *
+ *  Created on: 4 dic. 2026
+ *      Author: danie
+ */
+
+#include <stdio.h>
+#include "xil_printf.h"
+#include "xil_io.h"
+#include "xparameters.h"
+
+#define PWM_BASE_ADDR   XPAR_PWM_AXI_IP_0_S00_AXI_BASEADDR
+#define REG_SEL_FREQ    0x00  // slv_reg0(1 downto 0)
+#define REG_DUTY_CYCLE  0x04  // slv_reg1(7 downto 0)
+
+int leer_entero_uart(void) {
+    int valor = 0;
+    char c;
+    while (1) {
+        c = inbyte();
+        if (c == '\r' || c == '\n') {
+            outbyte('\r');
+            outbyte('\n');
+            break;
+        }
+        if (c >= '0' && c <= '9') {
+            outbyte(c);
+            valor = valor * 10 + (c - '0');
+        }
+    }
+    return valor;
+}
+
+int main(void) {
+    u32 sel_freq = 0;
+    u32 duty = 50;
+
+    Xil_Out32(PWM_BASE_ADDR + REG_SEL_FREQ, sel_freq);
+    Xil_Out32(PWM_BASE_ADDR + REG_DUTY_CYCLE, duty);
+
+    xil_printf("\r\n==========================================\r\n");
+    xil_printf("  Controlador PWM por AXI4-Lite (Zynq)   \r\n");
+    xil_printf("  Base Addr: 0x%08X                     \r\n", PWM_BASE_ADDR);
+    xil_printf("==========================================\r\n");
+
+    while (1) {
+        xil_printf("\r\nSeleccione una opcion:\r\n");
+        xil_printf("  [1] Cambiar selector de frecuencia (0 a 3)\r\n");
+        xil_printf("  [2] Cambiar Duty Cycle (0 a 255)\r\n");
+        xil_printf("  [3] Ver registros actuales\r\n");
+        xil_printf("Opcion > ");
+
+        int op = leer_entero_uart();
+
+        if (op == 1) {
+            xil_printf("Ingrese sel_freq (0 - 3): ");
+            int f = leer_entero_uart();
+            if (f >= 0 && f <= 3) {
+                sel_freq = (u32)f;
+                Xil_Out32(PWM_BASE_ADDR + REG_SEL_FREQ, sel_freq);
+                xil_printf("OK -> sel_freq actualizado a %d\r\n", sel_freq);
+            } else {
+                xil_printf("Valor fuera de rango (0..3).\r\n");
+            }
+        }
+        else if (op == 2) {
+            xil_printf("Ingrese duty_cycle (0 - 255): ");
+            int d = leer_entero_uart();
+            if (d >= 0 && d <= 255) {
+                duty = (u32)d;
+                Xil_Out32(PWM_BASE_ADDR + REG_DUTY_CYCLE, duty);
+                xil_printf("OK -> duty_cycle actualizado a %d\r\n", duty);
+            } else {
+                xil_printf("Valor fuera de rango (0..255).\r\n");
+            }
+        }
+        else if (op == 3) {
+            u32 r0 = Xil_In32(PWM_BASE_ADDR + REG_SEL_FREQ);
+            u32 r1 = Xil_In32(PWM_BASE_ADDR + REG_DUTY_CYCLE);
+            xil_printf("slv_reg0 (sel_freq)   = %d\r\n", r0 & 0x3);
+            xil_printf("slv_reg1 (duty_cycle) = %d\r\n", r1 & 0xFF);
+        }
+        else {
+            xil_printf("Opcion no valida.\r\n");
+        }
+    }
+
+    return 0;
+}

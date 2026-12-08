@@ -1,0 +1,9 @@
+/*
+ * main.c
+ *
+ *  Created on: 4 dic. 2026
+ *      Author: danie
+ */
+
+ssh artyz7-user00@lseserver.ddns.net
+minicom -D /dev/ArtyZ7-Board01 -b 115200

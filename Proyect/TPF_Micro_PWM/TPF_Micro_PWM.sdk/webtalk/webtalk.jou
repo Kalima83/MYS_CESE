@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# 
+# Start of session at: Tue Dec  8 18:02:48 2026
+# Process ID: 56012
+# Current directory: D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sdk/webtalk
+# Command line: wbtcv.exe -mode batch -source sdk_webtalk.tcl
+# Log file: D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sdk/webtalk/webtalk.log
+# Journal file: D:/TPF_Micro/Proyect/TPF_Micro_PWM/TPF_Micro_PWM.sdk/webtalk\webtalk.jou
+#-----------------------------------------------------------
+source sdk_webtalk.tcl

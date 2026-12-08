@@ -1,0 +1,10 @@
+Vivado Simulator 2018.1
+Time resolution is 1 ps
+Note: [Prueba 1: 20kHz / 25%] OK -> t_ON = 12160000 ps | T = 48640000 ps
+Time: 97395 ns  Iteration: 2  Process: /pwm_generator_tb/stim_proc  File: C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd
+Note: [Prueba 2: 20kHz / 50%] OK -> t_ON = 24320000 ps | T = 48640000 ps
+Time: 291955 ns  Iteration: 2  Process: /pwm_generator_tb/stim_proc  File: C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd
+Note: [Prueba 3: 10kHz / 75%] OK -> t_ON = 74880000 ps | T = 99840000 ps
+Time: 638715 ns  Iteration: 2  Process: /pwm_generator_tb/stim_proc  File: C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd
+Note: [Prueba 4: 1kHz / 50%] OK -> t_ON = 499200000 ps | T = 998400000 ps
+Time: 3733755 ns  Iteration: 2  Process: /pwm_generator_tb/stim_proc  File: C:/Users/danie/OneDrive/SE/micro y soft/TPF/pwm_generator_tb.vhd
